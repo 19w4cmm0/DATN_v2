@@ -1,0 +1,3 @@
+file 'segment_0.mp3'
+file 'segment_1.mp3'
+file 'segment_2.mp3'
